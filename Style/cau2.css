@@ -1,0 +1,53 @@
+*{margin :auto;}
+body {
+    font-family: "Times New Roman", serif;
+    font-size: 16px;
+}
+.khunglon{width: 950px;
+	height: 700px;}
+.khung123{
+	width: 800px;
+	height: auto;
+	border:solid 1px black;
+}
+h2 {
+    text-align: center;
+    color: #e6006e;         
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+td {
+    vertical-align: top;
+}
+
+.cot-trai {
+    width: 500px;
+}
+
+.cot-trai img {
+	float: right;
+    width: 200px;
+}
+
+.cot-phai {
+    width: 70%;
+}
+
+.muc {
+    color: white;
+    font-weight: bold;
+    background-color: #e6006e;   
+}
+
+
+ul.vuong {
+    list-style-type: square;
+}
+
+ul.tron {
+    list-style-type: circle;
+}

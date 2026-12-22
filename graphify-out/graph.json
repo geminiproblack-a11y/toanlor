@@ -1,0 +1,1 @@
+{"directed":false,"multigraph":false,"graph":{"schema_version":1,"graphify_version":"0.9.130"},"nodes":[{"id":"script_taitrang","label":"taitrang.js","_origin":"ast","community":0,"community_name":"taitrang.js","file_type":"code","norm_label":"taitrang.js","source_file":"Script/taitrang.js","source_location":"L1"}],"links":[],"hyperedges":[]}

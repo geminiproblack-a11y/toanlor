@@ -1,0 +1,50 @@
+{
+  "Script/taitrang.js": {
+    "mtime": 1797489162.0,
+    "seen": 1797491426.0255363,
+    "ast_hash": "aa16c94d7f546efa560a808fc691bbf4",
+    "semantic_hash": ""
+  },
+  "Style/cau1.css": {
+    "mtime": 1797490528.1640687,
+    "seen": 1797491426.0255451,
+    "ast_hash": "5939edb9a84c84636d13e04291995b76",
+    "semantic_hash": ""
+  },
+  "Style/cau2.css": {
+    "mtime": 1797489022.459855,
+    "seen": 1797491426.02555,
+    "ast_hash": "b3ad5d86ae378218f0e8e9dd7466aa50",
+    "semantic_hash": ""
+  },
+  "Style/cau3.css": {
+    "mtime": 1797489045.0718358,
+    "seen": 1797491426.0255527,
+    "ast_hash": "b3ad5d86ae378218f0e8e9dd7466aa50",
+    "semantic_hash": ""
+  },
+  "cau1.html": {
+    "mtime": 1797490526.9932823,
+    "seen": 1797491426.0255551,
+    "ast_hash": "369b6901c1597ce3d0c795c8b157e0db",
+    "semantic_hash": ""
+  },
+  "cau2.html": {
+    "mtime": 1797489012.1581836,
+    "seen": 1797491426.0255573,
+    "ast_hash": "fa9fc170f01b629fd5ae149f121c4b8c",
+    "semantic_hash": ""
+  },
+  "cau3.html": {
+    "mtime": 1797489035.5698276,
+    "seen": 1797491426.0255592,
+    "ast_hash": "3495b449646f61e5307d6ff1509a371c",
+    "semantic_hash": ""
+  },
+  "image/1797487988631_5577934132626487066_g7412152324926433711_42bdba354219d4827b114e1090d969a9.jpg": {
+    "mtime": 1797488554.9032393,
+    "seen": 1797491426.025561,
+    "ast_hash": "090c8ca278fb8af0eb07c425283e79dd",
+    "semantic_hash": ""
+  }
+}
